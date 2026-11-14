@@ -1,0 +1,12 @@
+node_modules/
+reports/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.jks
+*.keystore
+*.apk
+*.aab

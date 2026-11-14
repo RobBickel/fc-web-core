@@ -1,0 +1,11 @@
+{
+  "name": "@fire-channel/web-core",
+  "version": "0.1.0",
+  "description": "Shared TV-web logic: remote focus model, QoE session tracking, catalog client",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": { "lint": "tsc --noEmit", "test": "vitest run --reporter=default --reporter=junit --outputFile.junit=reports/junit.xml" },
+  "dependencies": { "@fire-channel/contracts": "file:../fc-contracts" },
+  "devDependencies": { "typescript": "5.6.3", "vitest": "2.1.8", "ajv": "8.17.1" }
+}
