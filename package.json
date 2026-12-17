@@ -7,5 +7,6 @@
   "types": "src/index.ts",
   "scripts": { "lint": "tsc --noEmit", "test": "vitest run --reporter=default --reporter=junit --outputFile.junit=reports/junit.xml" },
   "dependencies": { "@fire-channel/contracts": "file:../fc-contracts" },
-  "devDependencies": { "typescript": "5.6.3", "vitest": "2.1.8", "ajv": "8.17.1" }
+  "devDependencies": { "typescript": "5.6.3", "vitest": "2.1.8", "ajv": "8.17.1" },
+  "license": "PolyForm-Noncommercial-1.0.0"
 }
